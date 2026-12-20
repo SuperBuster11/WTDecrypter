@@ -3,5 +3,5 @@
     <Platform Name="x64" />
     <Platform Name="x86" />
   </Configurations>
-  <Project Path="WTDecrypter/WTDecrypter.vcxproj" />
+  <Project Path="WTDecrypter/WTDecrypter.vcxproj" Id="853110f1-a1d8-412f-bc02-f4033f9096a7" />
 </Solution>
