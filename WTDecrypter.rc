@@ -1,0 +1,15 @@
+// Program icon. The lowest icon id is the one Explorer shows for the .exe;
+// 101 must match IDI_APPICON in WTDecrypter.cpp.
+101 ICON "WTDecrypter_icon.ico"
+
+// Built-in UI texts; ids = IDR_LANG + index in g_langCode (WTDecrypter.cpp).
+200 RCDATA "lang/pl.json"
+201 RCDATA "lang/en.json"
+202 RCDATA "lang/de.json"
+203 RCDATA "lang/fr.json"
+204 RCDATA "lang/it.json"
+205 RCDATA "lang/es.json"
+206 RCDATA "lang/cs.json"
+207 RCDATA "lang/sk.json"
+208 RCDATA "lang/ru.json"
+209 RCDATA "lang/uk.json"

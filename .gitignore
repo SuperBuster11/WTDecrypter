@@ -1,0 +1,15 @@
+# Visual Studio
+.vs/
+x64/
+x86/
+Debug/
+Release/
+*.user
+
+# Game logs, captures and generated reports (contain data about the PC / account)
+*.clog
+*.clog.txt
+*.dap
+*.report.txt
+*-report.txt
+*.ai.txt
