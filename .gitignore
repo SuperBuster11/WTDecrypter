@@ -13,3 +13,6 @@ Release/
 *.report.txt
 *-report.txt
 *.ai.txt
+
+# Packages for download
+/dist/
